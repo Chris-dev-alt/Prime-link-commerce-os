@@ -216,3 +216,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Application source (the generic Python ignore rule above excludes this directory)
+!/lib/
+!/lib/**
