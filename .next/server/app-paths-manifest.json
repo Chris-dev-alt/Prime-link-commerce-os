@@ -1,0 +1,15 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/checkout/route": "app/api/checkout/route.js",
+  "/api/merchant/orders/[orderNumber]/delivery/route": "app/api/merchant/orders/[orderNumber]/delivery/route.js",
+  "/api/merchant/orders/[orderNumber]/payment/route": "app/api/merchant/orders/[orderNumber]/payment/route.js",
+  "/api/merchant/preorders/route": "app/api/merchant/preorders/route.js",
+  "/api/merchant/products/route": "app/api/merchant/products/route.js",
+  "/api/payments/manual/route": "app/api/payments/manual/route.js",
+  "/api/webhooks/payment/route": "app/api/webhooks/payment/route.js",
+  "/checkout/[slug]/page": "app/checkout/[slug]/page.js",
+  "/order/[orderNumber]/page": "app/order/[orderNumber]/page.js",
+  "/page": "app/page.js",
+  "/store/[slug]/page": "app/store/[slug]/page.js",
+  "/dashboard/page": "app/dashboard/page.js"
+}
